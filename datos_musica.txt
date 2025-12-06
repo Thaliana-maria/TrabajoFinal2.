@@ -1,0 +1,10 @@
+ARTISTA|The Beatles|Reino Unido|Rock
+ARTISTA|Shakira|Colombia|Pop Latino
+ARTISTA|Bad Bunny|Puerto Rico|Reggaeton
+CANCION|Hey Jude|431|Rock|The Beatles
+CANCION|Let It Be|243|Rock|The Beatles
+CANCION|Waka Waka|212|Pop Latino|Shakira
+CANCION|Titi Me Pregunto|256|Reggaeton|Bad Bunny
+LISTA|Mis Favoritas
+LISTA|Clasicos del Rock
+LISTA|Fiesta Latina
